@@ -7,7 +7,7 @@
 - Sai Vijay Nagarur
 - Sahith Reddy
 - Moksha Shah
-- Aryan B.
+- Aryan Bhagat
 
 ---
 
