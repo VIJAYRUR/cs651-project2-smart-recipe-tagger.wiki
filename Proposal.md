@@ -51,7 +51,7 @@
 
 ## System Architecture
 
-![System Diagram](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/System_Design/system-diagram.png)
+![System Diagram](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/System_Design/system%20design%20diagram.png)
 
 The Smart Recipe Tagger app connects a user's Pinterest food pins to Google's AI services. The React frontend sends requests to a Node/Express backend, which retrieves images from the Pinterest API, analyzes them with Google Vision to detect ingredients, and uses Google Gemini to generate short recipe summaries and tags. All processed data is stored in Google Firestore and displayed back to the user. All API calls are logged in Google Cloud for analytics and monitoring.
 
