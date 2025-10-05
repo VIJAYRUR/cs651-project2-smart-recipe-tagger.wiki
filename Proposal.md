@@ -33,25 +33,25 @@
 ## Interface Mockups
 
 ### Login Page
-![Login Page](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/mockups/login.png)
+![Login Page](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/Login.png)
 
 ### Board Selection
-![Board Selection](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/mockups/board-selection.png)
+![Board Selection](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/Board%20Selection.png)
 
 ### Analysis Dashboard
-![Analysis Dashboard](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/mockups/dashboard.png)
+![Analysis Dashboard](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/Analysis%20Dashboard.png)
 
 ### Recipe Detail View
-![Recipe Detail](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/mockups/recipe-detail.png)
+![Recipe Detail](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/Recipe%20Detail%20View.png)
 
 ### Analytics Page
-![Analytics](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/mockups/analytics.png)
+![Analytics](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/Analytics%20Page.png)
 
 ---
 
 ## System Architecture
 
-![System Diagram](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/system/architecture.png)
+![System Diagram](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/System_Design/system-diagram.png)
 
 The Smart Recipe Tagger app connects a user's Pinterest food pins to Google's AI services. The React frontend sends requests to a Node/Express backend, which retrieves images from the Pinterest API, analyzes them with Google Vision to detect ingredients, and uses Google Gemini to generate short recipe summaries and tags. All processed data is stored in Google Firestore and displayed back to the user. All API calls are logged in Google Cloud for analytics and monitoring.
 
@@ -94,3 +94,10 @@ The Smart Recipe Tagger app connects a user's Pinterest food pins to Google's AI
 **Step 6:** The React Dashboard retrieves and displays the processed pins with summaries, images, and filtering options.
 
 **Analytics:** All API calls and interactions are logged in Google Cloud Logging for performance tracking and analytics reporting.
+
+---
+
+## Project Status
+
+**Proposal Submitted:** October 4, 2025  
+**Next Steps:** Implementation phase, Firestore database setup, API integration, and frontend development
