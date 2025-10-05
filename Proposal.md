@@ -11,9 +11,7 @@
 
 ---
 
-## Proposal Document
-
-[View Full Proposal PDF](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Proposal/Proposal.pdf)
+## Proposal Document: [View Full Proposal PDF](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Proposal/Proposal.pdf)
 
 ---
 
@@ -94,10 +92,3 @@ The Smart Recipe Tagger app connects a user's Pinterest food pins to Google's AI
 **Step 6:** The React Dashboard retrieves and displays the processed pins with summaries, images, and filtering options.
 
 **Analytics:** All API calls and interactions are logged in Google Cloud Logging for performance tracking and analytics reporting.
-
----
-
-## Project Status
-
-**Proposal Submitted:** October 4, 2025  
-**Next Steps:** Implementation phase, Firestore database setup, API integration, and frontend development
