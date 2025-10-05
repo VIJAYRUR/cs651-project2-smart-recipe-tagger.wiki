@@ -57,7 +57,7 @@ The Smart Recipe Tagger app connects a user's Pinterest food pins to Google's AI
 
 ---
 
-## System Features
+## System Design
 
 - Pinterest login via OAuth 2.0
 - Automated image processing via Google Vision API
