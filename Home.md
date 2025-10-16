@@ -10,7 +10,7 @@
 - Sai Vijay Nagarur
 - Sahith Reddy
 - Moksha Shah
-- Aryan B.
+- Aryan Bhagat
 
 **GitHub Repository:** [cs651-project2-smart-recipe-tagger](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger)
 
