@@ -36,8 +36,11 @@
 ### Board Selection
 ![Board Selection](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/home-page.png)
 
-### Recipe Detail View
+### Recipe Dashboard
 ![Recipe Detail](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/recipe-dashboard.png)
+
+### Recipe Detail View
+![Recipe Detail](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/recipe-details.png)
 
 ### Analysis Dashboard
 ![Analysis Dashboard](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/analytic-dashboard-overview.png)
