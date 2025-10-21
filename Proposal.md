@@ -31,19 +31,19 @@
 ## Interface Mockups
 
 ### Login Page
-![Login Page](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/Login.png)
+![Login Page](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/login-page.png)
 
 ### Board Selection
-![Board Selection](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/Board%20Selection.png)
-
-### Analysis Dashboard
-![Analysis Dashboard](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/Analysis%20Dashboard.png)
+![Board Selection](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/home-page.png)
 
 ### Recipe Detail View
-![Recipe Detail](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/Recipe%20Detail%20View.png)
+![Recipe Detail](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/recipe-dashboard.png)
+
+### Analysis Dashboard
+![Analysis Dashboard](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/analytic-dashboard-overview.png)
 
 ### Analytics Page
-![Analytics](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/Analytics%20Page.png)
+![Analytics](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/categories-dashboard.png)
 
 ---
 
