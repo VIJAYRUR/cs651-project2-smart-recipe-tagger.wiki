@@ -9,44 +9,45 @@
 - Moksha Shah
 - Aryan Bhagat
 
----
-
-## Proposal Document: [View Full Proposal PDF](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Proposal/Proposal.pdf)
-
----
 
 ## Project Overview
 
-**Smart Recipe Tagger** is a Single Page Application (SPA) that connects to a user's Pinterest account to analyze food pins using Google Vision and Google Gemini APIs.
+Smart Recipe Tagger is now a web application that integrates with Google Photos to analyze food images and generate recipe suggestions using AI. Users authenticate with their Google account, browse their personal photo library, select food images, and receive AI-generated recipe insights.
 
-- **Google Vision API** detects food items and ingredients
-- **Google Gemini API** generates short recipe summaries and tags (e.g., Italian, Dessert, Vegetarian)
-- **Google Firestore** stores all processed data
-- Built with **React** (frontend) and **Node.js/Express** (backend)
-- Deployed on **Google Cloud Run**
-- Linked from the group's Project 1 static website
+This updated implementation replaces the earlier Pinterest+Node.js architecture with a more streamlined and privacy-friendly client-side model using Firebase Authentication, Google Photos Library API, and AI-based recipe recognition.
 
+What the Updated System Does?
+Google Login using Firebase Authentication
+
+Connects to Google Photos and retrieves the user’s photos
+
+* Displays a responsive photo gallery with multi-image selection
+* AI-based recipe recognition (upcoming) using models such as:
+  * Google Gemini Vision
+  * OpenAI Vision APIs
+  * Food classification/ingredient extraction models
+* Future features: recipe details, saved collections, analytics dashboard
 ---
 
 ## Interface Mockups
 
 ### Login Page
-![Login Page](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/login-page.png)
+<img width="1467" height="741" alt="image" src="https://github.com/user-attachments/assets/5307cea0-5bb5-4035-b944-52bc3d20549b" />
 
-### Board Selection
-![Board Selection](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/home-page.png)
 
-### Recipe Dashboard
-![Recipe Detail](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/recipe-dashboard.png)
+### Photo Selection
+<img width="623" height="842" alt="image" src="https://github.com/user-attachments/assets/c9dc1a1f-fa51-4015-88dd-1b4cc555a9d5" />
 
-### Recipe Detail View
-![Recipe Detail](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/recipe-details.png)
+### Dashboard
+<img width="997" height="431" alt="image" src="https://github.com/user-attachments/assets/ce6f425f-8074-4d14-a939-1135611f9bae" />
+
+### Detail View
+<img width="1036" height="749" alt="image" src="https://github.com/user-attachments/assets/8b96b17d-7850-4109-b703-d39cd09faa18" />
 
 ### Analysis Dashboard
-![Analysis Dashboard](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/analytic-dashboard-overview.png)
+<img width="1016" height="642" alt="image" src="https://github.com/user-attachments/assets/23c7370c-b5b9-45ae-b77d-c47475807c64" />
+<img width="1034" height="768" alt="image" src="https://github.com/user-attachments/assets/5600a047-3538-4c48-9a3e-c1414d0a3f52" />
 
-### Analytics Page
-![Analytics](https://github.com/VIJAYRUR/cs651-project2-smart-recipe-tagger/blob/main/Mockups/categories-dashboard.png)
 
 ---
 
@@ -58,14 +59,13 @@ The Smart Recipe Tagger app connects a user's Pinterest food pins to Google's AI
 
 ---
 
-## System Design
+## System Architecture
 
-- Pinterest login via OAuth 2.0
-- Automated image processing via Google Vision API
-- AI-generated recipe summaries and tags via Gemini API
-- Data storage and retrieval using Google Firestore
-- Interactive React dashboard for browsing and filtering results
-- Comprehensive logging via Google Cloud Logging for analytics
+The updated Smart Recipe Tagger architecture is built around Google Photos + Firebase Authentication, removing the previous dependency on Pinterest.
+
+<img width="715" height="553" alt="image" src="https://github.com/user-attachments/assets/b0bbfc85-051b-485b-8ee1-58bca3da1ba4" />
+
+
 
 ---
 
@@ -74,24 +74,45 @@ The Smart Recipe Tagger app connects a user's Pinterest food pins to Google's AI
 **Frontend:** React SPA  
 **Backend:** Node.js + Express  
 **Database:** Google Firestore  
-**External APIs:** Pinterest API, Google Vision API, Google Gemini API  
-**Deployment:** Google Cloud Run  
-**Monitoring:** Google Cloud Logging
+**External APIs:** Google Vision API, Google Gemini API  
+**Deployment:** Google Cloud Run - GAE
 
 ---
 
 ## Flow of Control
 
-**Step 1-2:** User authenticates via Pinterest OAuth. Backend retrieves food-related pins and image URLs.
+**Step 1: Google Login**
 
-**Step 3a:** Backend checks Firestore and skips pins that have already been processed.
+User signs in using Google OAuth via Firebase Authentication.
 
-**Step 3b:** New pins are sent to Google Vision API to detect food types, ingredients, and cuisine labels.
+**Step 2: Google Photos Access**
 
-**Step 4:** Vision results are passed to Google Gemini API, which generates short recipe summaries and category tags (e.g., Italian, Dessert, Vegetarian).
+The app requests read-only access to the user’s Google Photos library.
 
-**Step 5:** Combined Vision and Gemini results are stored in Firestore as structured documents containing pinId, imageUrl, visionLabels, geminiSummary, and tags.
+**Step 3: Photo Retrieval**
 
-**Step 6:** The React Dashboard retrieves and displays the processed pins with summaries, images, and filtering options.
+Photos are fetched using:
+photoslibrary.readonly scope
+Pagination for large libraries
+Real-time gallery rendering
 
-**Analytics:** All API calls and interactions are logged in Google Cloud Logging for performance tracking and analytics reporting.
+**Step 4: User Image Selection**
+
+User selects one or more images for recipe analysis.
+
+**Step 5: AI Analysis (Upcoming Implementation)**
+
+For each selected image:
+Image is processed by an AI Vision model
+Food items and ingredients are extracted
+A recipe summary is generated.
+Tags/categories (e.g., “Dessert”, “Italian”, “Vegetarian”) are assigned
+
+**Step 6: Display Results**
+
+Results will be shown in an interactive UI with:
+Detected food item(s)
+Suggested recipe
+Ingredients list
+Confidence scores
+Tags
