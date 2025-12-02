@@ -1,5 +1,7 @@
 ### Results for users in our team (Aryan, Vijay): 
 
+<img width="1356" height="613" alt="image" src="https://github.com/user-attachments/assets/a0aa6b69-8ce2-4b12-a676-0ba95ab4c919" />
+
 
 **SHOWING A SCREEN SHOT after adding a new image to the SocialNetwork X account and the resulting change in output when running the Application**
 
