@@ -1,8 +1,24 @@
 ### Screen shot showing history of commits
-
+<img width="323" height="65" alt="image" src="https://github.com/user-attachments/assets/a5dd35da-d00d-4d23-bbd3-aa7c91db1394" />
+<img width="1229" height="667" alt="image" src="https://github.com/user-attachments/assets/83f9635d-0acc-44ef-9c4f-dee8d1cf4f4d" />
 
 
 ### 5 screenshots taken over time showing the changes in your Issue board as work was done on the project.
+Planning Phase: 
+<img width="1296" height="491" alt="image" src="https://github.com/user-attachments/assets/cbaf2387-2da6-4810-ab76-c96e1be33d7a" />
+
+Authentication Phase:
+<img width="1222" height="417" alt="image" src="https://github.com/user-attachments/assets/08f62844-bc11-473f-ae6a-72f37f3b182f" />
+
+Photos + Vision Phase:
+<img width="1131" height="490" alt="image" src="https://github.com/user-attachments/assets/aea5d696-4f6a-4866-a1c3-4d19984818e3" />
+
+Gemini + Processing Phase:
+<img width="1199" height="453" alt="image" src="https://github.com/user-attachments/assets/5a816259-1709-4a43-8b19-cdff411ee3fc" />
+
+Deployment + Analytics Phase:
+<img width="1184" height="519" alt="image" src="https://github.com/user-attachments/assets/019c5fff-f956-4304-ac23-b3cca290be7f" />
+
 
 
 
