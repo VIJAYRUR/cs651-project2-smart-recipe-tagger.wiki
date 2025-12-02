@@ -1,12 +1,19 @@
 ### Results for users in our team (Aryan, Vijay): 
 
-<img width="1356" height="613" alt="image" src="https://github.com/user-attachments/assets/a0aa6b69-8ce2-4b12-a676-0ba95ab4c919" />
+<img width="550" height="613" alt="image" src="https://github.com/user-attachments/assets/a0aa6b69-8ce2-4b12-a676-0ba95ab4c919" />
 
-<img width="1024" height="624" alt="image" src="https://github.com/user-attachments/assets/acf2ee01-7384-40c5-abc0-4c6483511860" />
+<img width="550" height="624" alt="image" src="https://github.com/user-attachments/assets/acf2ee01-7384-40c5-abc0-4c6483511860" />
 
 
 
 **SHOWING A SCREEN SHOT after adding a new image to the SocialNetwork X account and the resulting change in output when running the Application**
+
+Adding a new photo: 
+<img width="550" height="550" alt="image" src="https://github.com/user-attachments/assets/4ac419fc-f55b-407e-a73d-89aacf3fab4b" />
+
+Trying to select a new photo:
+<img width="550" height="550" alt="image" src="https://github.com/user-attachments/assets/d52d8f17-4c43-44cf-a19e-23c3568505d2" />
+
 
 ### Screenshots of the data stored in "Google Database"
 <img width="966" height="423" alt="image" src="https://github.com/user-attachments/assets/303986f7-7ff4-42f4-933d-05d6480c00ea" />
