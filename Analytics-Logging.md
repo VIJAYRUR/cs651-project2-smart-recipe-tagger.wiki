@@ -1,4 +1,4 @@
-# Summary of Implementation - Analytics
+# Analytics
 
 
 I implemented custom Google-style analytics on both the frontend and backend of the Smart Recipe Tagger application.
@@ -56,7 +56,7 @@ Counts repeated refreshes as separate views
 Does not differentiate between authenticated vs unauthenticated sessions
 
 
-# Section 2: Google Logging
+# Google Logging
 
 <img width="1147" height="583" alt="image" src="https://github.com/user-attachments/assets/1dde9c44-1561-4e23-a559-a24cdd41959e" />
 
