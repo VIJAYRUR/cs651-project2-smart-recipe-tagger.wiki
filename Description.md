@@ -6,7 +6,7 @@
 
 
 
-List each major code file and describe its function.
+### List each major code file and describe its function.
 
 `client/src/main.jsx`
 * Entry point of the React application that bootstraps the UI in the browser.  
