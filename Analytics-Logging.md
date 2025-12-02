@@ -1,4 +1,4 @@
-### Summary of Implementation - Analytics
+# Summary of Implementation - Analytics
 
 
 I implemented custom Google-style analytics on both the frontend and backend of the Smart Recipe Tagger application.
