@@ -2,6 +2,9 @@
 
 <img width="1356" height="613" alt="image" src="https://github.com/user-attachments/assets/a0aa6b69-8ce2-4b12-a676-0ba95ab4c919" />
 
+<img width="1024" height="624" alt="image" src="https://github.com/user-attachments/assets/acf2ee01-7384-40c5-abc0-4c6483511860" />
+
+
 
 **SHOWING A SCREEN SHOT after adding a new image to the SocialNetwork X account and the resulting change in output when running the Application**
 
