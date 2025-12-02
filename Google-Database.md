@@ -49,7 +49,7 @@ When a user deletes a recipe from the UI, we remove both the Firestore document 
 
 <img width="621" height="210" alt="image" src="https://github.com/user-attachments/assets/58fb6da7-ace1-44ea-8ec3-c4b3432fe038" />
 
-### Queries From the App
+## Queries From the App
 
 the app performs several Firestore queries to drive the UI:
 Load all recipes for the logged-in user (Dashboard list)
