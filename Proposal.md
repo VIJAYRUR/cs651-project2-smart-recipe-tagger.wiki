@@ -23,8 +23,8 @@ Connects to Google Photos and retrieves the user’s photos
 
 * Displays a responsive photo gallery with multi-image selection
 * AI-based recipe recognition (upcoming) using models such as:
-  * Google Gemini Vision
-  * OpenAI Vision APIs
+  * Google Gemini
+  * Vision APIs
   * Food classification/ingredient extraction models
 * Future features: recipe details, saved collections, analytics dashboard
 ---
